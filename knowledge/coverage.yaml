@@ -20,11 +20,11 @@ physique:
   - {topic: Legs, glutes and calves}
   - {topic: Abs and core}
   - {topic: Muscle imbalances and unilateral training, docs: [phys-unilateral-imbalances]}
-  - {topic: Deloads and fatigue management}
+  - {topic: Deloads and fatigue management, docs: [phys-deloads]}
   - {topic: Strength programming (powerlifting basics)}
   - {topic: Posture and aesthetics}
   - {topic: Body composition measurement}
-  - {topic: Classic bodybuilder profiles (Arnold, Reeves, Yates)}
+  - {topic: "Classic bodybuilder profiles (Arnold, Reeves, Yates)"}
 nutrition:
   - {topic: Protein amount, docs: [nut-protein-intake]}
   - {topic: Protein timing, docs: [nut-protein-distribution]}
@@ -34,17 +34,17 @@ nutrition:
   - {topic: Cutting, docs: [nut-contest-prep]}
   - {topic: Carbohydrates and training}
   - {topic: Dietary fat and hormones}
-  - {topic: Micronutrients (vitamin D, iron, magnesium)}
-  - {topic: Sodium, potassium and water retention}
-  - {topic: Meal prep and food safety}
-  - {topic: Other supplements (omega-3, beta-alanine, citrulline)}
+  - {topic: "Micronutrients (vitamin D, iron, magnesium)"}
+  - {topic: "Sodium, potassium and water retention"}
+  - {topic: Meal prep and food safety, docs: [nut-meal-prep-food-safety]}
+  - {topic: "Other supplements (omega-3, beta-alanine, citrulline)"}
 health:
   - {topic: Sleep duration, docs: [health-sleep-duration]}
   - {topic: Alcohol, docs: [health-alcohol-muscle]}
   - {topic: Daily steps, docs: [health-daily-steps]}
   - {topic: Peptides and unapproved drugs, docs: [health-igf1-peptides]}
   - {topic: Circadian rhythm and light}
-  - {topic: Testosterone and natural hormone health}
+  - {topic: Testosterone and natural hormone health, docs: [health-sleep-testosterone]}
   - {topic: Cardiovascular and metabolic health markers}
   - {topic: Gut health}
   - {topic: Stress and recovery}
@@ -53,7 +53,7 @@ health:
   - {topic: Longevity}
 appearance:
   - {topic: Sunscreen, docs: [app-sunscreen-skin-aging]}
-  - {topic: Acne treatment basics}
+  - {topic: Acne treatment basics, docs: [app-acne-basics]}
   - {topic: Retinoids}
   - {topic: Facial puffiness and leanness}
   - {topic: Haircuts and face shape}
@@ -76,7 +76,7 @@ wealth:
   - {topic: Self-employment tax, docs: [wealth-self-employment-tax]}
   - {topic: Index funds vs active funds, docs: [wealth-index-funds]}
   - {topic: Retirement accounts (Roth IRA, 401k), docs: [wealth-roth-ira]}
-  - {topic: Compound interest}
+  - {topic: Compound interest, docs: [wealth-compound-interest]}
   - {topic: Budgeting systems}
   - {topic: Asset allocation and risk}
   - {topic: Real estate investing basics}
@@ -89,8 +89,8 @@ faith:
   - {topic: Reading the Bible in context}
   - {topic: Biblical leadership}
   - {topic: The body and stewardship}
-  - {topic: Perseverance and suffering}
-  - {topic: Money and generosity}
+  - {topic: Perseverance and suffering, docs: [faith-perseverance]}
+  - {topic: Money and generosity, docs: [faith-money-generosity]}
 discipline:
   - {topic: Habit formation, docs: [disc-habit-formation]}
   - {topic: If-then planning, docs: [disc-implementation-intentions]}
