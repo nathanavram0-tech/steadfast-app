@@ -18,7 +18,7 @@ physique:
   - {topic: Back width and thickness}
   - {topic: Arms (biceps and triceps)}
   - {topic: Legs, glutes and calves}
-  - {topic: Abs and core}
+  - {topic: Abs and core, docs: [phys-abs-spot-reduction]}
   - {topic: Muscle imbalances and unilateral training, docs: [phys-unilateral-imbalances]}
   - {topic: Deloads and fatigue management, docs: [phys-deloads]}
   - {topic: Strength programming (powerlifting basics)}
@@ -34,8 +34,8 @@ nutrition:
   - {topic: Cutting, docs: [nut-contest-prep]}
   - {topic: Carbohydrates and training}
   - {topic: Dietary fat and hormones}
-  - {topic: "Micronutrients (vitamin D, iron, magnesium)"}
-  - {topic: "Sodium, potassium and water retention"}
+  - {topic: "Micronutrients (vitamin D, iron, magnesium)", docs: [nut-vitamin-d]}
+  - {topic: "Sodium, potassium and water retention", docs: [nut-sodium]}
   - {topic: Meal prep and food safety, docs: [nut-meal-prep-food-safety]}
   - {topic: "Other supplements (omega-3, beta-alanine, citrulline)"}
 health:
@@ -87,8 +87,8 @@ faith:
   - {topic: Anxiety and trust, docs: [faith-anxiety-prayer]}
   - {topic: Work and diligence, docs: [faith-work-diligence]}
   - {topic: Reading the Bible in context}
-  - {topic: Biblical leadership}
-  - {topic: The body and stewardship}
+  - {topic: Biblical leadership, docs: [faith-servant-leadership]}
+  - {topic: The body and stewardship, docs: [faith-body-stewardship]}
   - {topic: Perseverance and suffering, docs: [faith-perseverance]}
   - {topic: Money and generosity, docs: [faith-money-generosity]}
 discipline:
@@ -99,7 +99,7 @@ discipline:
   - {topic: Goal setting, docs: [disc-goal-setting]}
   - {topic: Focus and deep work, docs: [disc-focus-attention-residue]}
   - {topic: Emotional regulation}
-  - {topic: Confidence and self-efficacy}
+  - {topic: Confidence and self-efficacy, docs: [disc-self-efficacy]}
   - {topic: Why people fail to stay consistent}
 communication:
   - {topic: Negotiation anchoring, docs: [comm-first-offer-anchoring]}

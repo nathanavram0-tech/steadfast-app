@@ -27,7 +27,9 @@ const cases = [['How can I build more upper chest?', 'trainer', 'phys-upper-ches
   ['are index funds better than picking stocks', 'money', 'wealth-index-funds'], ['what should I charge for a wedding film', 'money', 'biz-wedding-video-pricing'], ['how fast should I reply to inquiries', 'money', 'biz-lead-response-speed'],
   ['I feel anxious, what does the Bible say', 'faith', 'faith-anxiety-prayer'], ['I keep getting distracted while editing and can\'t focus', 'mind', 'disc-focus-attention-residue'],
   ['should I take a deload week', 'trainer', 'phys-deloads'], ['how do I get rid of acne', 'glow', 'app-acne-basics'], ['how long does meal prep last in the fridge', 'fuel', 'nut-meal-prep-food-safety'],
-  ['how does compound interest work', 'money', 'wealth-compound-interest'], ['what does the Bible say about giving money', 'faith', 'faith-money-generosity'], ['I want to give up, it is too hard', 'faith', 'faith-perseverance'], ['does lack of sleep lower testosterone', 'trainer', 'health-sleep-testosterone']];
+  ['how does compound interest work', 'money', 'wealth-compound-interest'], ['what does the Bible say about giving money', 'faith', 'faith-money-generosity'], ['I want to give up, it is too hard', 'faith', 'faith-perseverance'], ['does lack of sleep lower testosterone', 'trainer', 'health-sleep-testosterone'],
+  ['will crunches burn my belly fat', 'trainer', 'phys-abs-spot-reduction'], ['how much vitamin d do I need', 'fuel', 'nut-vitamin-d'], ['why is my face puffy after salty food', 'glow', 'nut-sodium'],
+  ['how do I get more confidence', 'mind', 'disc-self-efficacy'], ['what does the Bible say about taking care of my body', 'faith', 'faith-body-stewardship'], ['what does Jesus say about being a leader', 'faith', 'faith-servant-leadership']];
 for (const [q, a, want] of cases) { const got = top(q, a); ok(got === want, `"${q}" (${a}) -> ${want}`, got); }
 const faithOnly = K.searchLibrary(L, ms, 'protein', { departments: K.AGENT_DEPTS.faith, limit: 5 });
 ok(faithOnly.every(h => K.AGENT_DEPTS.faith.includes(h.doc.department)), 'a coach only searches its own departments');
