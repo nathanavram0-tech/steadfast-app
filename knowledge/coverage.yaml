@@ -24,7 +24,7 @@ physique:
   - {topic: Strength programming (powerlifting basics)}
   - {topic: Posture and aesthetics}
   - {topic: Body composition measurement}
-  - {topic: "Classic bodybuilder profiles (Arnold, Reeves, Yates)"}
+  - {topic: "Classic bodybuilder profiles (Arnold, Reeves, Yates)", docs: [expert-arnold-schwarzenegger]}
 nutrition:
   - {topic: Protein amount, docs: [nut-protein-intake]}
   - {topic: Protein timing, docs: [nut-protein-distribution]}
@@ -45,10 +45,10 @@ health:
   - {topic: Peptides and unapproved drugs, docs: [health-igf1-peptides]}
   - {topic: Circadian rhythm and light}
   - {topic: Testosterone and natural hormone health, docs: [health-sleep-testosterone]}
-  - {topic: Cardiovascular and metabolic health markers}
+  - {topic: Cardiovascular and metabolic health markers, docs: [health-blood-pressure]}
   - {topic: Gut health}
   - {topic: Stress and recovery}
-  - {topic: Hydration}
+  - {topic: Hydration, docs: [health-hydration]}
   - {topic: Bloodwork basics}
   - {topic: Longevity}
 appearance:
@@ -77,16 +77,16 @@ wealth:
   - {topic: Index funds vs active funds, docs: [wealth-index-funds]}
   - {topic: Retirement accounts (Roth IRA, 401k), docs: [wealth-roth-ira]}
   - {topic: Compound interest, docs: [wealth-compound-interest]}
-  - {topic: Budgeting systems}
-  - {topic: Asset allocation and risk}
+  - {topic: Budgeting systems, docs: [wealth-budgeting]}
+  - {topic: Asset allocation and risk, docs: [wealth-asset-allocation]}
   - {topic: Real estate investing basics}
-  - {topic: Business finances and cash flow}
+  - {topic: Business finances and cash flow, docs: [biz-recordkeeping]}
 faith:
   - {topic: Discipline and self-control, docs: [faith-discipline-scripture]}
   - {topic: Prayer, docs: [faith-anxiety-prayer]}
   - {topic: Anxiety and trust, docs: [faith-anxiety-prayer]}
   - {topic: Work and diligence, docs: [faith-work-diligence]}
-  - {topic: Reading the Bible in context}
+  - {topic: Reading the Bible in context, docs: [faith-reading-in-context]}
   - {topic: Biblical leadership, docs: [faith-servant-leadership]}
   - {topic: The body and stewardship, docs: [faith-body-stewardship]}
   - {topic: Perseverance and suffering, docs: [faith-perseverance]}
