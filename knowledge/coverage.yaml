@@ -43,13 +43,13 @@ health:
   - {topic: Alcohol, docs: [health-alcohol-muscle]}
   - {topic: Daily steps, docs: [health-daily-steps]}
   - {topic: Peptides and unapproved drugs, docs: [health-igf1-peptides]}
-  - {topic: Circadian rhythm and light}
+  - {topic: Circadian rhythm and light, docs: [health-circadian-light]}
   - {topic: Testosterone and natural hormone health, docs: [health-sleep-testosterone]}
   - {topic: Cardiovascular and metabolic health markers, docs: [health-blood-pressure]}
-  - {topic: Gut health}
-  - {topic: Stress and recovery}
+  - {topic: Gut health, docs: [health-probiotics-gut]}
+  - {topic: Stress and recovery, docs: [health-stress-coping]}
   - {topic: Hydration, docs: [health-hydration]}
-  - {topic: Bloodwork basics}
+  - {topic: Bloodwork basics, docs: [health-cholesterol-test]}
   - {topic: Longevity}
 appearance:
   - {topic: Sunscreen, docs: [app-sunscreen-skin-aging]}
@@ -66,7 +66,7 @@ business:
   - {topic: Client retention and referrals}
   - {topic: Content marketing and social growth}
   - {topic: Personal branding}
-  - {topic: Advertising basics}
+  - {topic: Advertising basics, docs: [biz-ftc-ad-disclosure]}
   - {topic: Hiring and delegation}
   - {topic: Business models and recurring revenue}
   - {topic: Entrepreneur profiles}
@@ -79,7 +79,7 @@ wealth:
   - {topic: Compound interest, docs: [wealth-compound-interest]}
   - {topic: Budgeting systems, docs: [wealth-budgeting]}
   - {topic: Asset allocation and risk, docs: [wealth-asset-allocation]}
-  - {topic: Real estate investing basics}
+  - {topic: Real estate investing basics, docs: [wealth-reits]}
   - {topic: Business finances and cash flow, docs: [biz-recordkeeping]}
 faith:
   - {topic: Discipline and self-control, docs: [faith-discipline-scripture]}
