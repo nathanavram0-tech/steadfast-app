@@ -32,12 +32,12 @@ nutrition:
   - {topic: Caffeine, docs: [nut-caffeine]}
   - {topic: Lean bulking, docs: [nut-lean-bulk]}
   - {topic: Cutting, docs: [nut-contest-prep]}
-  - {topic: Carbohydrates and training}
+  - {topic: Carbohydrates and training, docs: [nut-carbohydrates]}
   - {topic: Dietary fat and hormones}
-  - {topic: "Micronutrients (vitamin D, iron, magnesium)", docs: [nut-vitamin-d]}
+  - {topic: "Micronutrients (vitamin D, iron, magnesium)", docs: [nut-vitamin-d, nut-iron]}
   - {topic: "Sodium, potassium and water retention", docs: [nut-sodium]}
   - {topic: Meal prep and food safety, docs: [nut-meal-prep-food-safety]}
-  - {topic: "Other supplements (omega-3, beta-alanine, citrulline)"}
+  - {topic: "Other supplements (omega-3, beta-alanine, citrulline)", docs: [nut-omega-3]}
 health:
   - {topic: Sleep duration, docs: [health-sleep-duration]}
   - {topic: Alcohol, docs: [health-alcohol-muscle]}
@@ -50,7 +50,7 @@ health:
   - {topic: Stress and recovery, docs: [health-stress-coping]}
   - {topic: Hydration, docs: [health-hydration]}
   - {topic: Bloodwork basics, docs: [health-cholesterol-test]}
-  - {topic: Longevity}
+  - {topic: Longevity, docs: [health-activity-guidelines]}
 appearance:
   - {topic: Sunscreen, docs: [app-sunscreen-skin-aging]}
   - {topic: Acne treatment basics, docs: [app-acne-basics]}
@@ -67,7 +67,7 @@ business:
   - {topic: Content marketing and social growth}
   - {topic: Personal branding}
   - {topic: Advertising basics, docs: [biz-ftc-ad-disclosure]}
-  - {topic: Hiring and delegation}
+  - {topic: Hiring and delegation, docs: [biz-hiring-contractors]}
   - {topic: Business models and recurring revenue}
   - {topic: Entrepreneur profiles}
 wealth:
@@ -98,7 +98,7 @@ discipline:
   - {topic: Procrastination, docs: [disc-procrastination]}
   - {topic: Goal setting, docs: [disc-goal-setting]}
   - {topic: Focus and deep work, docs: [disc-focus-attention-residue]}
-  - {topic: Emotional regulation}
+  - {topic: Emotional regulation, docs: [faith-anger-emotions]}
   - {topic: Confidence and self-efficacy, docs: [disc-self-efficacy]}
   - {topic: Why people fail to stay consistent}
 communication:

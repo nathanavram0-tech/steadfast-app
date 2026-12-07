@@ -33,7 +33,9 @@ const cases = [['How can I build more upper chest?', 'trainer', 'phys-upper-ches
   ['how should I split stocks and bonds', 'money', 'wealth-asset-allocation'], ['what receipts should I keep for my business', 'money', 'biz-recordkeeping'], ['what is a normal blood pressure', 'trainer', 'health-blood-pressure'],
   ['how much water should I drink', 'fuel', 'health-hydration'], ['how do I make a budget', 'money', 'wealth-budgeting'], ['how many Mr Olympia titles did Arnold win', 'trainer', 'expert-arnold-schwarzenegger'], ['how should I read the Bible in context', 'faith', 'faith-reading-in-context'],
   ['does light at night mess up my sleep', 'mind', 'health-circadian-light'], ['I feel stressed out, how do I cope', 'mind', 'health-stress-coping'], ['should I take probiotics for gut health', 'fuel', 'health-probiotics-gut'],
-  ['what are healthy cholesterol levels', 'trainer', 'health-cholesterol-test'], ['how do I invest in real estate', 'money', 'wealth-reits'], ['do I have to say ad on sponsored posts', 'money', 'biz-ftc-ad-disclosure']];
+  ['what are healthy cholesterol levels', 'trainer', 'health-cholesterol-test'], ['how do I invest in real estate', 'money', 'wealth-reits'], ['do I have to say ad on sponsored posts', 'money', 'biz-ftc-ad-disclosure'],
+  ['should I take fish oil omega-3', 'fuel', 'nut-omega-3'], ['how many carbs should I eat for training', 'fuel', 'nut-carbohydrates'], ['do I need an iron supplement', 'fuel', 'nut-iron'],
+  ['how much exercise do adults need for longevity', 'trainer', 'health-activity-guidelines'], ['should I hire a second shooter as a contractor', 'money', 'biz-hiring-contractors'], ['how do I control my anger', 'faith', 'faith-anger-emotions']];
 for (const [q, a, want] of cases) { const got = top(q, a); ok(got === want, `"${q}" (${a}) -> ${want}`, got); }
 const faithOnly = K.searchLibrary(L, ms, 'protein', { departments: K.AGENT_DEPTS.faith, limit: 5 });
 ok(faithOnly.every(h => K.AGENT_DEPTS.faith.includes(h.doc.department)), 'a coach only searches its own departments');
