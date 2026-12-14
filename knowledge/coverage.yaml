@@ -23,7 +23,7 @@ physique:
   - {topic: Deloads and fatigue management, docs: [phys-deloads]}
   - {topic: Strength programming (powerlifting basics)}
   - {topic: Posture and aesthetics}
-  - {topic: Body composition measurement}
+  - {topic: Body composition measurement, docs: [phys-body-composition]}
   - {topic: "Classic bodybuilder profiles (Arnold, Reeves, Yates)", docs: [expert-arnold-schwarzenegger]}
 nutrition:
   - {topic: Protein amount, docs: [nut-protein-intake]}
@@ -33,7 +33,7 @@ nutrition:
   - {topic: Lean bulking, docs: [nut-lean-bulk]}
   - {topic: Cutting, docs: [nut-contest-prep]}
   - {topic: Carbohydrates and training, docs: [nut-carbohydrates]}
-  - {topic: Dietary fat and hormones}
+  - {topic: Dietary fat and hormones, docs: [nut-dietary-fat]}
   - {topic: "Micronutrients (vitamin D, iron, magnesium)", docs: [nut-vitamin-d, nut-iron]}
   - {topic: "Sodium, potassium and water retention", docs: [nut-sodium]}
   - {topic: Meal prep and food safety, docs: [nut-meal-prep-food-safety]}
@@ -54,7 +54,7 @@ health:
 appearance:
   - {topic: Sunscreen, docs: [app-sunscreen-skin-aging]}
   - {topic: Acne treatment basics, docs: [app-acne-basics]}
-  - {topic: Retinoids}
+  - {topic: Retinoids, docs: [app-retinoids]}
   - {topic: Facial puffiness and leanness}
   - {topic: Haircuts and face shape}
   - {topic: Jaw and face exercise claims (mewing)}
@@ -103,7 +103,7 @@ discipline:
   - {topic: Why people fail to stay consistent}
 communication:
   - {topic: Negotiation anchoring, docs: [comm-first-offer-anchoring]}
-  - {topic: Public speaking}
+  - {topic: Public speaking, docs: [comm-public-speaking]}
   - {topic: Active listening}
   - {topic: Storytelling}
   - {topic: Conflict resolution}

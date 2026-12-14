@@ -35,7 +35,8 @@ const cases = [['How can I build more upper chest?', 'trainer', 'phys-upper-ches
   ['does light at night mess up my sleep', 'mind', 'health-circadian-light'], ['I feel stressed out, how do I cope', 'mind', 'health-stress-coping'], ['should I take probiotics for gut health', 'fuel', 'health-probiotics-gut'],
   ['what are healthy cholesterol levels', 'trainer', 'health-cholesterol-test'], ['how do I invest in real estate', 'money', 'wealth-reits'], ['do I have to say ad on sponsored posts', 'money', 'biz-ftc-ad-disclosure'],
   ['should I take fish oil omega-3', 'fuel', 'nut-omega-3'], ['how many carbs should I eat for training', 'fuel', 'nut-carbohydrates'], ['do I need an iron supplement', 'fuel', 'nut-iron'],
-  ['how much exercise do adults need for longevity', 'trainer', 'health-activity-guidelines'], ['should I hire a second shooter as a contractor', 'money', 'biz-hiring-contractors'], ['how do I control my anger', 'faith', 'faith-anger-emotions']];
+  ['how much exercise do adults need for longevity', 'trainer', 'health-activity-guidelines'], ['should I hire a second shooter as a contractor', 'money', 'biz-hiring-contractors'], ['how do I control my anger', 'faith', 'faith-anger-emotions'],
+  ['how do I start using adapalene without irritation', 'glow', 'app-retinoids'], ['does a low-fat diet lower testosterone', 'fuel', 'nut-dietary-fat'], ['is BMI accurate for muscular people', 'trainer', 'phys-body-composition'], ['how do I get over my fear of public speaking', 'mind', 'comm-public-speaking']];
 for (const [q, a, want] of cases) { const got = top(q, a); ok(got === want, `"${q}" (${a}) -> ${want}`, got); }
 const faithOnly = K.searchLibrary(L, ms, 'protein', { departments: K.AGENT_DEPTS.faith, limit: 5 });
 ok(faithOnly.every(h => K.AGENT_DEPTS.faith.includes(h.doc.department)), 'a coach only searches its own departments');
