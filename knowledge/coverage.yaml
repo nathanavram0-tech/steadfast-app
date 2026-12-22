@@ -16,8 +16,8 @@ physique:
   - {topic: Researcher profiles, docs: [expert-brad-schoenfeld, expert-eric-helms]}
   - {topic: Side delts and shoulder width, docs: [phys-side-delts]}
   - {topic: Back width and thickness}
-  - {topic: Arms (biceps and triceps)}
-  - {topic: Legs, glutes and calves}
+  - {topic: Arms (biceps and triceps), docs: [phys-triceps-overhead]}
+  - {topic: "Legs, glutes and calves", docs: [phys-squat-depth]}
   - {topic: Abs and core, docs: [phys-abs-spot-reduction]}
   - {topic: Muscle imbalances and unilateral training, docs: [phys-unilateral-imbalances]}
   - {topic: Deloads and fatigue management, docs: [phys-deloads]}
@@ -57,7 +57,7 @@ appearance:
   - {topic: Retinoids, docs: [app-retinoids]}
   - {topic: Facial puffiness and leanness}
   - {topic: Haircuts and face shape}
-  - {topic: Jaw and face exercise claims (mewing)}
+  - {topic: Jaw and face exercise claims (mewing), docs: [app-mewing-claims]}
 business:
   - {topic: Offers and value (Hormozi), docs: [expert-alex-hormozi]}
   - {topic: Getting clients for videography, docs: [biz-lead-response-speed]}
@@ -100,11 +100,11 @@ discipline:
   - {topic: Focus and deep work, docs: [disc-focus-attention-residue]}
   - {topic: Emotional regulation, docs: [faith-anger-emotions]}
   - {topic: Confidence and self-efficacy, docs: [disc-self-efficacy]}
-  - {topic: Why people fail to stay consistent}
+  - {topic: Why people fail to stay consistent, docs: [disc-habit-formation, disc-implementation-intentions, disc-willpower-ego-depletion]}
 communication:
   - {topic: Negotiation anchoring, docs: [comm-first-offer-anchoring]}
   - {topic: Public speaking, docs: [comm-public-speaking]}
   - {topic: Active listening}
   - {topic: Storytelling}
   - {topic: Conflict resolution}
-  - {topic: Leadership}
+  - {topic: Leadership, docs: [comm-leadership-managers]}
