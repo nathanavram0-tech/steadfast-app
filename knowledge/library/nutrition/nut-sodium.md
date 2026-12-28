@@ -2,7 +2,7 @@
 id: nut-sodium
 title: Sodium, salt and water retention
 department: nutrition
-topics: [sodium, salt, water retention, bloat, puffy face, potassium, processed food, daily value]
+topics: [sodium, salt, water retention, bloat, potassium, processed food, daily value]
 evidence: 1
 agents: [fuel, glow, main]
 researched: 2026-11-16

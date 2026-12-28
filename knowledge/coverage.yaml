@@ -21,7 +21,7 @@ physique:
   - {topic: Abs and core, docs: [phys-abs-spot-reduction]}
   - {topic: Muscle imbalances and unilateral training, docs: [phys-unilateral-imbalances]}
   - {topic: Deloads and fatigue management, docs: [phys-deloads]}
-  - {topic: Strength programming (powerlifting basics)}
+  - {topic: Strength programming (powerlifting basics), docs: [phys-strength-programming]}
   - {topic: Posture and aesthetics}
   - {topic: Body composition measurement, docs: [phys-body-composition]}
   - {topic: "Classic bodybuilder profiles (Arnold, Reeves, Yates)", docs: [expert-arnold-schwarzenegger]}
@@ -55,7 +55,7 @@ appearance:
   - {topic: Sunscreen, docs: [app-sunscreen-skin-aging]}
   - {topic: Acne treatment basics, docs: [app-acne-basics]}
   - {topic: Retinoids, docs: [app-retinoids]}
-  - {topic: Facial puffiness and leanness}
+  - {topic: Facial puffiness and leanness, docs: [app-facial-puffiness]}
   - {topic: Haircuts and face shape}
   - {topic: Jaw and face exercise claims (mewing), docs: [app-mewing-claims]}
 business:
@@ -64,7 +64,7 @@ business:
   - {topic: Pricing creative services, docs: [biz-wedding-video-pricing]}
   - {topic: Sales calls and closing}
   - {topic: Client retention and referrals}
-  - {topic: Content marketing and social growth}
+  - {topic: Content marketing and social growth, docs: [biz-instagram-reach]}
   - {topic: Personal branding}
   - {topic: Advertising basics, docs: [biz-ftc-ad-disclosure]}
   - {topic: Hiring and delegation, docs: [biz-hiring-contractors]}
